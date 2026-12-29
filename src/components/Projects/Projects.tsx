@@ -36,6 +36,9 @@ const CardSlot = styled.div<{ $order: number }>`
 
 const COLUMN_COUNT = 2;
 
+// Categorias que viram botão de filtro (nomes em português e inglês)
+const FILTER_CATEGORIES = ["Tecnologia", "Technology", "Design"];
+
 export default function Projects() {
   const { t } = useTranslation("projects");
   const { t: tUi } = useTranslation("projectsUi");
@@ -48,7 +51,9 @@ export default function Projects() {
     items.forEach((project) => {
       project.categories?.forEach((category) => unique.add(category));
     });
-    return Array.from(unique);
+    return Array.from(unique).filter((category) =>
+      FILTER_CATEGORIES.includes(category),
+    );
   }, [items]);
 
   const filteredProjects = useMemo(() => {

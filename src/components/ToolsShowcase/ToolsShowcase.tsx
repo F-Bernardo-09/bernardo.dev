@@ -43,7 +43,14 @@ import {
   SiDiscord,
 } from "react-icons/si";
 import { FaJava, FaGithub, FaSlack } from "react-icons/fa";
-import { TbSql, TbApi, TbMap, TbLayoutGrid, TbCode } from "react-icons/tb";
+import {
+  TbSql,
+  TbApi,
+  TbMap,
+  TbLayoutGrid,
+  TbCode,
+  TbBrandAdobePremiere,
+} from "react-icons/tb";
 import { DiPhotoshop, DiIllustrator } from "react-icons/di";
 import { VscVscode } from "react-icons/vsc";
 import { BsMicrosoftTeams } from "react-icons/bs";
@@ -109,6 +116,7 @@ const icons: Record<string, IconType> = {
   Photoshop: DiPhotoshop,
   Illustrator: DiIllustrator,
   InDesign: TbLayoutGrid,
+  "Premiere Pro": TbBrandAdobePremiere,
   Inkscape: SiInkscape,
   CorelDRAW: TbLayoutGrid,
   GIMP: SiGimp,
