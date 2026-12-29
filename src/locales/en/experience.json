@@ -12,16 +12,39 @@
         {
           "id": "role-loopis-consultor",
           "title": "Commercial Consultant",
-          "period": { "start": "2026-06", "end": null },
+          "period": {
+            "start": "2026-06",
+            "end": null
+          },
           "description": "I prepare commercial proposals, contracts, and pricing for technology projects. I bridge the gap between client needs and the development team, defining clear and feasible scopes.",
           "ariaLabel": "Commercial Consultant at Loopis Jr., since June 2026"
         },
         {
           "id": "role-loopis-trainee",
           "title": "Commercial Trainee",
-          "period": { "start": "2026-01", "end": "2026-06" },
+          "period": {
+            "start": "2026-01",
+            "end": "2026-06"
+          },
           "description": "I followed the analysis of technology demands, helping to prepare commercial proposals and contracts and to calculate project pricing.",
           "ariaLabel": "Commercial Trainee at Loopis Jr., from January to June 2026"
+        }
+      ]
+    },
+    {
+      "id": "company-pipecap",
+      "name": "Pipe&Cap Games",
+      "link": null,
+      "roles": [
+        {
+          "id": "role-pipecap-artist",
+          "title": "2D Artist and UI Designer",
+          "period": {
+            "start": "2025-11",
+            "end": null
+          },
+          "description": "I work on art conception for the studio's games, creating illustrations and interfaces. While the studio was still called Mandacaru Studio, I also created its visual identity.",
+          "ariaLabel": "2D Artist and UI Designer at Pipe&Cap Games, since November 2025"
         }
       ]
     },
@@ -33,7 +56,10 @@
         {
           "id": "role-solitu-designer",
           "title": "Freelance Designer",
-          "period": { "start": "2024-08", "end": null },
+          "period": {
+            "start": "2024-08",
+            "end": null
+          },
           "description": "I develop visual identities, logos, and digital campaign materials for international clients, ensuring visual consistency and interfaces with intuitive navigation.",
           "ariaLabel": "Freelance Designer at Solitu Creative Agency, since August 2024"
         }
@@ -47,7 +73,10 @@
         {
           "id": "role-freelance-designer",
           "title": "Freelance Designer",
-          "period": { "start": "2020-01", "end": null },
+          "period": {
+            "start": "2020-01",
+            "end": null
+          },
           "description": "I create visual identities, social media graphics, and web layouts. I follow the entire project cycle, from the initial alignment with the client to the final delivery of the interface, prioritizing clarity and functionality.",
           "ariaLabel": "Freelance Designer, since 2020"
         }

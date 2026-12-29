@@ -99,6 +99,14 @@
         {
           "name": "InDesign",
           "link": "https://www.adobe.com/products/indesign.html"
+        },
+        {
+          "name": "Premiere Pro",
+          "link": "https://www.adobe.com/products/premiere.html"
+        },
+        {
+          "name": "Blender",
+          "link": "https://www.blender.org"
         }
       ]
     },

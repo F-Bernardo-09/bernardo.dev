@@ -4,20 +4,23 @@
       "id": "proj-verde-arido",
       "title": "Verde Árido",
       "subtitle": "Inteligência e Sustentabilidade no Semiárido",
-      "summary": "Plataforma Agtech de manejo da palma forrageira e nutrição de rebanho selecionada para a final do Campus Mobile.",
+      "summary": "Plataforma Agtech de manejo da palma forrageira e nutrição de rebanho, finalista no 14º Campus Mobile e selecionada também para a 15ª edição.",
       "period": {
         "start": "2025-11",
         "end": null,
         "label": "Desde nov 2025"
       },
-      "context": "14ª Edição do Campus Mobile — Instituto Claro / POLI-USP",
+      "context": "14ª e 15ª Edições do Campus Mobile — Instituto Claro / POLI-USP",
       "relevance": 1,
       "featured": true,
       "status": "Em andamento",
       "categories": ["Tecnologia", "Design"],
-      "description": "O Verde Árido é uma plataforma Agtech desenvolvida por estudantes de ADS do IFSertãoPB (Campus Cajazeiras) para fortalecer a pecuária no semiárido brasileiro no enfrentamento da seca. Selecionado entre 477 projetos no 14º Campus Mobile (Instituto Claro/POLI-USP), o projeto avançou para a final na categoria Green Tech & Agtech após imersão em São Paulo, conquistando premiação e desenvolvendo protótipos focados no manejo da palma forrageira e na precisão nutricional do rebanho.",
+      "description": "O Verde Árido é uma plataforma Agtech desenvolvida por estudantes de ADS do IFSertãoPB (Campus Cajazeiras) para fortalecer a pecuária no semiárido brasileiro no enfrentamento da seca. Selecionado entre 477 projetos no 14º Campus Mobile (Instituto Claro/POLI-USP), o projeto avançou para a final na categoria Green Tech & Agtech após imersão em São Paulo, conquistando premiação e desenvolvendo protótipos focados no manejo da palma forrageira e na precisão nutricional do rebanho. Em 2026, o projeto também foi selecionado para a 15ª edição do Campus Mobile e segue em desenvolvimento.",
       "content": [
-        { "type": "heading", "text": "Sobre o projeto" },
+        {
+          "type": "heading",
+          "text": "Sobre o projeto"
+        },
         {
           "type": "paragraph",
           "text": "O Verde Árido é uma plataforma Agtech concebida para atuar diretamente junto a agricultores e produtores rurais no enfrentamento da seca no semiárido brasileiro."
@@ -26,7 +29,10 @@
           "type": "paragraph",
           "text": "A solução foca na resiliência climática por meio do manejo tecnológico da palma forrageira e orientações que vão desde o preparo do solo até a nutrição de precisão do rebanho, buscando aumentar a produtividade e o lucro dos produtores."
         },
-        { "type": "heading", "text": "Reconhecimento e Campus Mobile" },
+        {
+          "type": "heading",
+          "text": "Reconhecimento e Campus Mobile"
+        },
         {
           "type": "paragraph",
           "text": "Selecionado em um recorde nacional com 477 projetos e cerca de 900 inscritos na 14ª edição do Campus Mobile (promovido pelo Instituto Claro em parceria com a POLI-USP), o Verde Árido representou o IFSertãoPB na Semana Imersiva em São Paulo."
@@ -39,7 +45,14 @@
             "Na disputa pela imersão internacional no Vale do Silício (EUA), seguimos competindo com as demais equipes até o anúncio do resultado. A convite da Claro, participamos do Web Summit Rio, no Rio de Janeiro, onde acompanhamos a divulgação dos projetos selecionados."
           ]
         },
-        { "type": "heading", "text": "Validação e desenvolvimento" },
+        {
+          "type": "paragraph",
+          "text": "O Verde Árido também foi selecionado para a 15ª edição do Campus Mobile, e a equipe participará da Semana Imersiva em fevereiro de 2027."
+        },
+        {
+          "type": "heading",
+          "text": "Validação e desenvolvimento"
+        },
         {
           "type": "paragraph",
           "text": "A ideia, a interface e o protótipo já foram validados em campo, em mais de 50 validações com produtores de fazendas pequenas, médias e grandes."
@@ -48,7 +61,10 @@
           "type": "paragraph",
           "text": "O aplicativo segue em construção: após a validação, a equipe está desenvolvendo a plataforma."
         },
-        { "type": "heading", "text": "Equipe e meu papel" },
+        {
+          "type": "heading",
+          "text": "Equipe e meu papel"
+        },
         {
           "type": "paragraph",
           "text": "O Verde Árido é feito por três pessoas: eu, André Pamplona e João Batista, que trabalhamos juntos do conceito ao desenvolvimento."
@@ -89,7 +105,6 @@
         }
       ]
     },
-
     {
       "id": "proj-guardioes",
       "title": "Guardiões da Bandeira",
@@ -97,15 +112,15 @@
       "summary": "Jogo mobile de estratégia multiplayer 2D inspirado no folclore brasileiro, que transforma a tradicional brincadeira de Pega-Bandeira em uma experiência digital competitiva.",
       "period": {
         "start": "2025-11",
-        "end": null,
-        "label": "Desde nov 2025"
+        "end": "2026-12",
+        "label": "Nov 2025 – Dez 2026"
       },
-      "context": "Game Dev Quest — Mandacaru Studio",
+      "context": "Game Dev Quest — Pipe&Cap Games (antiga Mandacaru Studio)",
       "relevance": 1,
       "featured": true,
-      "status": "Em andamento",
+      "status": "Concluído",
       "categories": ["Tecnologia", "Design"],
-      "description": "O Guardiões da Bandeira é um jogo multiplayer de estratégia 2D desenvolvido pela Mandacaru Studio, que combina mecânicas competitivas com personagens do folclore brasileiro. O projeto ficou entre os cinco destaques do circuito Game Dev Quest, conquistando o troféu de Melhor Trajetória e uma premiação internacional que garantiu à equipe uma viagem à Alemanha, com destino à Gamescom, um dos principais eventos mundiais da indústria de jogos.",
+      "description": "O Guardiões da Bandeira é um jogo multiplayer de estratégia 2D desenvolvido pela Pipe&Cap Games (antiga Mandacaru Studio), que combina mecânicas competitivas com personagens do folclore brasileiro. O projeto ficou entre os cinco destaques do circuito Game Dev Quest, conquistando o troféu de Melhor Trajetória e uma premiação internacional que garantiu à equipe uma viagem à Alemanha, com destino à Gamescom, um dos principais eventos mundiais da indústria de jogos.",
       "content": [
         {
           "type": "heading",
@@ -142,7 +157,7 @@
             "Curupira: protetor da floresta de pés ao contrário, torna aliados temporariamente invisíveis.",
             "Cuca: a bruxa em forma de jacaré espalha gosma invisível para prender os oponentes.",
             "Boto Cor-de-Rosa: usa seu charme para deixar adversários apaixonados e desorientados.",
-            "Mãe de Ouro: entidade luminosa misteriosa que revela sua verdadeira forma para aterrorizar os adversários."
+            "Alamoa: entidade luminosa misteriosa que revela sua verdadeira forma para aterrorizar os adversários."
           ]
         },
         {
@@ -151,16 +166,17 @@
         },
         {
           "type": "paragraph",
-          "text": "O projeto segue em desenvolvimento, com foco na evolução da experiência de jogo e na consolidação de sua identidade visual."
+          "text": "O projeto foi concluído. Desde então, o estúdio responsável, antes chamado Mandacaru Studio, passou a se chamar Pipe&Cap Games."
         },
         {
           "type": "paragraph",
-          "text": "Atuei na prototipagem de interfaces (UI), no design de mapas e na construção da identidade visual da Mandacaru Studio, além de contribuir para a gestão da equipe e do orçamento vinculado ao edital de fomento da FAPESQ/SECTIES."
+          "text": "Atuei como ilustrador, na prototipagem de interfaces (UI), no design de mapas e na construção da identidade visual da Mandacaru Studio, além de contribuir para a gestão da equipe e do orçamento vinculado ao edital de fomento da FAPESQ/SECTIES."
         }
       ],
       "tags": [
         "Game Dev",
         "UI/UX",
+        "Ilustração",
         "Identidade Visual",
         "Mobile",
         "Folclore Brasileiro"
@@ -192,8 +208,12 @@
       "id": "proj-bernardo-dev",
       "title": "Website Portfólio",
       "subtitle": "Design e código em um só projeto",
-      "summary": "Portfólio pessoal bilíngue em React e TypeScript, com tema claro e escuro, páginas de detalhe dos projetos e formulário de contato com Web3Forms.",
-      "period": { "start": "2025-01", "end": null, "label": "Desde 2025" },
+      "summary": "Portfólio pessoal bilíngue em React e TypeScript, com tema claro e escuro, filtro de projetos por categoria, páginas de detalhe e formulário de contato com Web3Forms.",
+      "period": {
+        "start": "2025-01",
+        "end": null,
+        "label": "Desde 2025"
+      },
       "context": "Projeto pessoal",
       "relevance": 1,
       "featured": true,
@@ -201,24 +221,36 @@
       "categories": ["Tecnologia", "Design"],
       "description": "Portfólio pessoal criado para reunir projetos de design e desenvolvimento em um único lugar. É uma aplicação de página única em React 19 e TypeScript, com rotas e conteúdo em português e inglês, SEO dinâmico, tema claro e escuro e formulário de contato com verificação anti-spam.",
       "content": [
-        { "type": "heading", "text": "Sobre o projeto" },
+        {
+          "type": "heading",
+          "text": "Sobre o projeto"
+        },
         {
           "type": "paragraph",
           "text": "O bernardo-alencar.dev é este site: um portfólio bilíngue que apresenta meus projetos, minha formação, minha experiência e as ferramentas que uso. Foi pensado para unir a parte visual e a parte técnica, com um sistema de design consistente e uma base de código organizada em componentes reutilizáveis."
         },
-        { "type": "heading", "text": "Funcionalidades" },
+        {
+          "type": "heading",
+          "text": "Funcionalidades"
+        },
         {
           "type": "list",
           "items": [
             "Rotas localizadas em português e inglês (/pt e /en), com troca de idioma e textos organizados em arquivos JSON por seção.",
+            "Página de projetos com filtro por categoria e uma prévia dos destaques na página inicial.",
+            "Currículo para download em português e inglês.",
             "Páginas de detalhe para cada projeto, com conteúdo montado a partir de blocos tipados (título, parágrafo, lista, imagem e galeria).",
             "Tema claro e escuro, que segue a preferência do sistema e guarda a escolha da pessoa no navegador.",
             "Menu lateral para telas pequenas e destaque da seção ativa na página inicial.",
             "Imagens com carregamento preguiçoso e placeholder animado.",
-            "Formulário de contato com Web3Forms e campo honeypot, com estados de envio, sucesso e erro traduzidos."
+            "Formulário de contato com Web3Forms e campo honeypot, com contador de caracteres e estados de envio, sucesso e erro traduzidos.",
+            "Animações de entrada, página 404 e tela de contingência para erros inesperados."
           ]
         },
-        { "type": "heading", "text": "Tecnologias" },
+        {
+          "type": "heading",
+          "text": "Tecnologias"
+        },
         {
           "type": "list",
           "items": [
@@ -229,17 +261,23 @@
             "Deploy na Vercel, com cabeçalhos de segurança e Content-Security-Policy configurados."
           ]
         },
-        { "type": "heading", "text": "Decisões técnicas" },
+        {
+          "type": "heading",
+          "text": "Decisões técnicas"
+        },
         {
           "type": "list",
           "items": [
-            "SEO dinâmico: título, descrição, URL canônica, Open Graph e links hreflang mudam conforme a página e o idioma, e um sitemap descreve as versões em cada língua.",
+            "SEO dinâmico: título, descrição, URL canônica, Open Graph e links hreflang mudam conforme a página e o idioma, e um sitemap descreve as versões de cada página e projeto em cada língua. Dados estruturados (JSON-LD), Google Search Console e Google Analytics completam a configuração.",
             "Tema gerenciado com Context API e um hook próprio, com persistência em localStorage.",
             "Navegação sincronizada com o scroll por um hook que usa requestAnimationFrame para evitar cálculos a cada evento.",
             "Acessibilidade: rótulos ARIA, textos alternativos, foco visível e animações desativadas quando o usuário prefere movimento reduzido."
           ]
         },
-        { "type": "heading", "text": "Meu papel" },
+        {
+          "type": "heading",
+          "text": "Meu papel"
+        },
         {
           "type": "paragraph",
           "text": "Projetei a interface e desenvolvi toda a aplicação, do sistema de design e dos componentes à configuração de SEO, segurança e publicação."
@@ -265,10 +303,101 @@
       ]
     },
     {
+      "id": "proj-catemp",
+      "title": "CATEMP",
+      "subtitle": "Lojas online para microempreendedoras",
+      "summary": "Plataforma web, ainda em desenvolvimento, para que microempreendedoras criem a própria loja online e recebam pedidos de orçamento pelo WhatsApp.",
+      "period": {
+        "start": "2026-10",
+        "end": null,
+        "label": "Desde out 2026"
+      },
+      "context": "Projeto de Extensão — IFSertãoPB Campus Cajazeiras",
+      "relevance": 1,
+      "featured": true,
+      "status": "Em andamento",
+      "categories": ["Tecnologia", "Extensão"],
+      "description": "O CATEMP é uma plataforma web em desenvolvimento em que microempreendedoras criam e administram suas próprias lojas online, com catálogo, endereço exclusivo e pedidos de orçamento pelo WhatsApp.",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Sobre o projeto"
+        },
+        {
+          "type": "paragraph",
+          "text": "O CATEMP é uma plataforma em desenvolvimento, pensada para que cada microempreendedora tenha sua própria loja online, com identidade, endereço e catálogo independentes. Não é um marketplace: o cliente entra direto na loja de uma vendedora e vê apenas os produtos e serviços dela."
+        },
+        {
+          "type": "paragraph",
+          "text": "O projeto piloto atende um negócio de aluguel e montagem de ornamentações para festas."
+        },
+        {
+          "type": "heading",
+          "text": "Como vai funcionar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "O cliente navega pelo catálogo e monta um carrinho, sem precisar criar conta.",
+            "O pedido segue para o WhatsApp da vendedora em uma mensagem pronta, onde orçamento e disponibilidade são combinados.",
+            "A vendedora gerencia itens, fotos, categorias e temas em um painel próprio.",
+            "Novas lojas são liberadas pelo administrador por meio de um código de uso único."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Tecnologias"
+        },
+        {
+          "type": "list",
+          "items": [
+            "React, TypeScript, Vite e Tailwind CSS.",
+            "React Router para as rotas.",
+            "Supabase para banco de dados, autenticação, armazenamento de imagens e funções no servidor."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Desenvolvimento"
+        },
+        {
+          "type": "paragraph",
+          "text": "O CATEMP ainda está em desenvolvimento e não foi finalizado. As funcionalidades descritas fazem parte da proposta e podem mudar ao longo da construção."
+        },
+        {
+          "type": "heading",
+          "text": "Meu papel"
+        },
+        {
+          "type": "paragraph",
+          "text": "O CATEMP é desenvolvido por uma equipe de quatro pessoas: eu, André Pamplona, João Batista e João Victor Ramalho. Participo do planejamento e do desenvolvimento da plataforma, desde a definição dos requisitos até a construção da aplicação e a documentação."
+        }
+      ],
+      "tags": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "Extensão Universitária"
+      ],
+      "image": {
+        "src": "/assets/projects/proj-github.png",
+        "alt": "Tela da plataforma Github"
+      },
+      "primaryLink": 0,
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/F-Bernardo-09/CatEmp",
+          "type": "github"
+        }
+      ]
+    },
+    {
       "id": "proj-replast3d",
       "title": "RePlast3D",
       "subtitle": "1º Lugar — Competição Intercursos",
-      "summary": "Transformação de resíduos plásticos da instituição em filamento para impressão 3D.",
+      "summary": "Proposta para transformar resíduos plásticos da instituição em filamento para impressão 3D.",
       "period": {
         "start": "2025-12",
         "end": "2025-12",
@@ -279,24 +408,30 @@
       "featured": true,
       "status": "Concluído",
       "categories": ["Pesquisa", "Tecnologia"],
-      "description": "Projeto premiado com o 1º lugar na competição intercurso da Semana da Tecnologia do IFSertãoPB, focado na implementação de soluções sustentáveis dentro do ambiente acadêmico, reaproveitando resíduos para criar filamento de impressão 3D com baixo custo.",
+      "description": "Proposta premiada com o 1º lugar na competição intercurso da Semana da Tecnologia do IFSertãoPB: reaproveitar resíduos plásticos do ambiente acadêmico para produzir filamento de impressão 3D com baixo custo.",
       "content": [
-        { "type": "heading", "text": "Sobre o projeto" },
         {
-          "type": "paragraph",
-          "text": "Projeto premiado com o 1º lugar na competição intercurso da Semana da Tecnologia do IFSertãoPB, focado na implementação de soluções sustentáveis dentro do ambiente acadêmico."
+          "type": "heading",
+          "text": "Sobre o projeto"
         },
         {
           "type": "paragraph",
-          "text": "A proposta transforma resíduos plásticos gerados pela própria instituição em filamento para impressão 3D, suprindo demandas dos laboratórios com foco em viabilidade e baixo custo."
+          "text": "Projeto premiado com o 1º lugar na competição intercurso da Semana da Tecnologia do IFSertãoPB, voltado a soluções sustentáveis dentro do ambiente acadêmico."
         },
-        { "type": "heading", "text": "Meu papel" },
         {
           "type": "paragraph",
-          "text": "Atuei como idealizador e na área de marketing do projeto."
+          "text": "A proposta é transformar resíduos plásticos gerados pela própria instituição em filamento para impressão 3D, para suprir demandas dos laboratórios com foco em viabilidade e baixo custo."
+        },
+        {
+          "type": "heading",
+          "text": "Meu papel"
+        },
+        {
+          "type": "paragraph",
+          "text": "Idealizei o projeto junto com os demais membros da equipe. Também fiquei responsável por estruturar a apresentação, organizando o raciocínio, o conteúdo e os slides usados para defender a ideia na competição."
         }
       ],
-      "tags": ["Sustentabilidade", "Prototipagem", "Apresentação Técnica"],
+      "tags": ["Sustentabilidade", "Ideação", "Apresentação Técnica"],
       "image": {
         "src": "/assets/projects/proj-replast3d.webp",
         "alt": "Apresentação do projeto RePlast3D mostrando o processo de transformação de plástico reciclado em filamento para impressão 3D"
@@ -321,7 +456,10 @@
       "categories": ["Design", "Comunicação", "Extensão"],
       "description": "O Plot Twist Club é um projeto de extensão vinculado ao NUCCA do IFSertãoPB Campus Cajazeiras, estruturado na forma de cineclube com encontros semanais para estudantes da rede pública e comunidade. Além de promover o cinema nacional e a leitura crítica da realidade, o projeto dedica parte de suas exibições a obras que dialogam com a área de Análise e Desenvolvimento de Sistemas, explorando computação, programação e tecnologia.",
       "content": [
-        { "type": "heading", "text": "Sobre o projeto" },
+        {
+          "type": "heading",
+          "text": "Sobre o projeto"
+        },
         {
           "type": "paragraph",
           "text": "O Plot Twist Club é um projeto de extensão vinculado ao Núcleo de Comunicação, Cultura e Artes (NUCCA) do IFSertãoPB Campus Cajazeiras, criado para promover o acesso democrático à linguagem cinematográfica."
@@ -330,12 +468,18 @@
           "type": "paragraph",
           "text": "Com encontros semanais voltados a discentes do ensino médio de escolas públicas e da comunidade local, o cineclube utiliza o audiovisual como ferramenta educativa para desenvolver o pensamento crítico, a argumentação e a formação cidadã."
         },
-        { "type": "heading", "text": "Conexão com Tecnologia e ADS" },
+        {
+          "type": "heading",
+          "text": "Conexão com Tecnologia e ADS"
+        },
         {
           "type": "paragraph",
           "text": "O projeto conta com um foco especial na exibição e debate de filmes relacionados à área de computação, programação e tecnologia — abordando tanto a história real quanto aspectos fictícios do ecossistema digital."
         },
-        { "type": "heading", "text": "Meu papel" },
+        {
+          "type": "heading",
+          "text": "Meu papel"
+        },
         {
           "type": "paragraph",
           "text": "Desenvolvi a identidade visual completa do projeto, traduzindo visualmente sua essência cultural, moderna e voltada ao pensamento crítico, além de apoiar na estruturação e divulgação das exibições."
@@ -376,19 +520,28 @@
       "featured": false,
       "status": "Concluído",
       "categories": ["Comunicação", "Design"],
-      "description": "O Pod Adm foi o projeto de conclusão do meu curso técnico em Administração. A ideia foi criar um canal de troca entre empresários locais e a comunidade de Lavras da Mangabeira (CE), transformando conhecimento de gestão em algo acessível para todos.",
+      "description": "O Pod Adm foi o projeto de conclusão do meu curso técnico em Administração, realizado entre julho e dezembro de 2023. A ideia foi criar um canal de troca entre empresários locais e a comunidade de Lavras da Mangabeira (CE), transformando conhecimento de gestão em algo acessível para todos.",
       "content": [
-        { "type": "heading", "text": "Sobre o projeto" },
+        {
+          "type": "heading",
+          "text": "Sobre o projeto"
+        },
         {
           "type": "paragraph",
-          "text": "O Pod Adm foi o projeto de conclusão do meu curso técnico em Administração. A ideia foi criar um canal de troca entre empresários locais e a comunidade de Lavras da Mangabeira (CE), transformando conhecimento de gestão em algo acessível para todos."
+          "text": "O Pod Adm foi o projeto de conclusão do meu curso técnico em Administração, realizado entre julho e dezembro de 2023. A ideia foi criar um canal de troca entre empresários locais e a comunidade de Lavras da Mangabeira (CE), transformando conhecimento de gestão em algo acessível para todos."
         },
-        { "type": "heading", "text": "Como funciona" },
+        {
+          "type": "heading",
+          "text": "Como funciona"
+        },
         {
           "type": "paragraph",
           "text": "O Pod Adm é o projeto social da Quarta Turma de Administração da EEEP Prof. Gustavo Augusto Lima. A proposta é convidar empresários de Lavras da Mangabeira para uma conversa e repassar aos telespectadores conteúdo informativo, com transmissão pelos canais do YouTube e do Instagram."
         },
-        { "type": "heading", "text": "Meu papel" },
+        {
+          "type": "heading",
+          "text": "Meu papel"
+        },
         {
           "type": "paragraph",
           "text": "Atuei como idealizador e na área de marketing do projeto."
@@ -405,6 +558,11 @@
           "label": "YouTube",
           "url": "https://www.youtube.com/@PODADM",
           "type": "youtube"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/4.turma.adm.ep/",
+          "type": "instagram"
         }
       ]
     }
