@@ -36,6 +36,12 @@ const ImageWrapper = styled(LazyImage)`
   border-radius: var(--radius-card) var(--radius-card) 0 0;
 `;
 
+const ImageLink = styled(Link)`
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+`;
+
 const DetailLink = styled(Link)`
   position: absolute;
   top: var(--spacing-sm);
@@ -57,6 +63,7 @@ const DetailLink = styled(Link)`
     background-color 0.25s ease-out,
     color 0.25s ease-out;
 
+  ${ProjectCardWrapper}:hover &,
   &:hover,
   &:focus-visible {
     background-color: var(--accent-green);
@@ -117,13 +124,15 @@ export default function ProjectCard({ project }: ProjectCardProps) {
   const detailPath = localizedPath(`/projects/${project.id}`, i18n.language);
 
   return (
-    <ProjectCardWrapper>
+    <ProjectCardWrapper className="arrow-trigger">
       <ImageWrapper
         src={project.image.src}
         alt={project.image.alt}
         width={1600}
         height={900}
       >
+        <ImageLink to={detailPath} tabIndex={-1} aria-hidden="true" />
+
         <DetailLink
           to={detailPath}
           className="arrow-trigger"
